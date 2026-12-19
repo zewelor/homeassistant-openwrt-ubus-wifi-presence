@@ -56,6 +56,18 @@
       "groupName": "Python dependencies"
     },
     {
+      "description": "Home Assistant 2026.8 pins guppy3 3.1.7, which fails to build on Python 3.15",
+      "matchManagers": ["mise"],
+      "matchDepNames": ["python"],
+      "allowedVersions": "/^3\\.14\\./"
+    },
+    {
+      "matchManagers": ["mise", "custom.regex"],
+      "matchDepNames": ["node", "python", "shellcheck", "shfmt", "uv", "jdx/mise"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
       "matchManagers": ["npm"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Node development dependencies",
