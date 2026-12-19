@@ -56,6 +56,12 @@
       "groupName": "Python dependencies"
     },
     {
+      "matchManagers": ["mise", "custom.regex"],
+      "matchDepNames": ["node", "python", "shellcheck", "shfmt", "uv", "jdx/mise"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
+    },
+    {
       "matchManagers": ["npm"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "Node development dependencies",
