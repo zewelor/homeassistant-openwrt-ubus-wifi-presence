@@ -269,7 +269,7 @@ log_header "Installing test dependencies"
 "$MISE_UV" pip install --requirement requirements_test.txt
 
 log_header "Installing runtime dependencies"
-if [[ -s requirements.txt ]] && grep -qv '^#' requirements.txt | grep -q '[^[:space:]]'; then
+if [[ -s requirements.txt ]] && grep -Eq '^[[:space:]]*[^#[:space:]]' requirements.txt; then
     "$MISE_UV" pip install --requirement requirements.txt
 else
     log_info "No runtime dependencies defined (this is normal for blueprints)"
