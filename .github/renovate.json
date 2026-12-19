@@ -27,12 +27,12 @@
       "minimumReleaseAge": "7 days"
     },
     {
-      "description": "Disable release age checks for hassfest digest updates",
+      "description": "Check the age of hassfest digest updates when a timestamp is available",
       "matchManagers": ["github-actions"],
       "matchDatasources": ["github-digest"],
       "matchPackageNames": ["home-assistant/actions"],
       "matchUpdateTypes": ["digest"],
-      "minimumReleaseAge": null
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     },
     {
       "matchManagers": ["github-actions"],
