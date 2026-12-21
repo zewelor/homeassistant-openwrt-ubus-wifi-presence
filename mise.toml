@@ -1,5 +1,5 @@
 # renovate: datasource=github-releases depName=jdx/mise
-min_version = "2026.12.6"
+min_version = "2026.12.7"
 
 [tools]
 node = "26.15.0"
